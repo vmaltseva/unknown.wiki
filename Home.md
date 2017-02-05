@@ -1,1 +1,1 @@
-.
+![Треугольник](https://cloud.mail.ru/home/треугольные.jpg).
